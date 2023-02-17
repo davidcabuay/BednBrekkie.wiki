@@ -72,6 +72,8 @@
 | `accuracy`      |    integer    | not null                       |
 | `location`      |    integer    | not null                       |
 | `value`         |    integer    | not null                       |
+| `created_at`    |    datetime   | not null                       |
+| `updated_at`    |    datetime   | not null                       |
 
 + `author_id` references `users`  
 + `listing_id` references `listings`
