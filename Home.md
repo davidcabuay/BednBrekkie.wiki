@@ -1,8 +1,8 @@
-Welcome to the AirBnB-Clone---Fullstack-Project wiki!
+Welcome to the BednBrekkie wiki!
 
-# AirBnB-Clone Design Documents
+# BednBrekkie Design Documents
 
-[AirBnB-Clone Live]()
+[BednBrekkie Live]()
 
 + [Feature List](feature-list)
 + [Schema](schema)
