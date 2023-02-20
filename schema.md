@@ -4,14 +4,14 @@
 | **column name**   | **data type** | **details**               |
 |:------------------|:-------------:|:--------------------------|
 | `id`              | bigint        | not null, primary key     |
-| `username`        | string        | not null, indexed, unique |
+| `first_name`      | string        | not null                  |
+| `last_name`       | string        | not null                  |
 | `email`           | string        | not null, indexed, unique |         
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-+ index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reservations`
@@ -28,7 +28,6 @@
 | `description`     |      text     | not null                       |
 | `address`         |     string    | not null                       |
 | `city`            |     string    | not null                       |
-| `country`         |     string    | not null                       |
 | `num_of_guests`   |    integer    | not null                       |
 | `num_of_bedrooms` |    integer    | not null                       |
 | `num_of_beds`     |    integer    | not null                       |
@@ -57,6 +56,7 @@
 + index on `booker_id`
 + index on `listing_id`
 + `belongs_to booker`
++ `belongs_to listing`
 
 
 ## `reviews`
@@ -80,3 +80,4 @@
 + index on `author_id`
 + index on `listing_id`
 + `belongs_to author`
++ `belongs_to listing`
