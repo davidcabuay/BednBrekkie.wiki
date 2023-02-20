@@ -1,5 +1,7 @@
 #  Feature List
 
+BednBrekkie is a clone of AirBnB where users can find unique places for the perfect staycation here in the Bay Area!
+
 ### 1. Hosting 
 
 ### 2. New account creation, login, and guest/demo login (2 days)
