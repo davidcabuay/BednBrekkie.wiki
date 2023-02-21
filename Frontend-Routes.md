@@ -10,7 +10,7 @@
 + `/listings/:id`
   + `Listings` (show page)
   + `Reviews` 
-+ `/reservations/new`
++ `/reservations`
   + `Reservations` (user reservations index page)
 + `/reservations/new`
   + `BookReservation`
