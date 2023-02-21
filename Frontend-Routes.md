@@ -2,11 +2,11 @@
 + `/`
   + `Splash`
 + `/login`
-  + `SessionForm`
+  + `LoginForm`
 + `/signup`
-  + `SessionForm`
+  + `SignupForm`
 + `/feed`
-  + `ChirpIndex`
+  + `ListingIndex`
     + `ChirpIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
