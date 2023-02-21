@@ -4,8 +4,8 @@ Welcome to the BednBrekkie wiki!
 
 [BednBrekkie Live]()
 
-+ [Feature List](feature-list)
-+ [Schema](schema)
-+ [Sample State](sample-state)
-+ [Backend Routes](backend-routes)
-+ [Frontend Routes](frontend-routes)
++ [Feature List](Feature-List)
++ [Schema](Schema)
++ [Sample State](Sample-State)
++ [Backend Routes](Backend-Routes)
++ [Frontend Routes](Frontend-Routes)
