@@ -7,6 +7,7 @@
   + `SignupForm`
 + `/users/:id`
   + `Reservation` (most recent reservation)
+  + `Listings` (users listings as host)
 + `/listings/:id`
   + `Listings` (show page)
   + `Reviews` 
