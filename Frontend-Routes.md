@@ -1,20 +1,20 @@
 ## Frontend Routes
 + `/`
-  + `Splash`
+  + `Listings` (Index Page)
 + `/login`
   + `LoginForm`
 + `/signup`
   + `SignupForm`
-+ `/feed`
-  + `ListingIndex`
-    + `ChirpIndexItem`
-+ `/users/:userId`
-  + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
++ `/users/:id`
+  + `Reservation` (most recent reservation)
++ `/listings/:id`
+  + `Listings` (show page)
+  + `Reviews` 
++ `/reservations/new`
+  + `Reservations` (user reservations index page)
++ `/reservations/new`
+  + `BookReservation`
++ `/reservations/update`
+  + `UpdateReservation`
++ `/reservations/delete`
+  + `DeleteReservation`
